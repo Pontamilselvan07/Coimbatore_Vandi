@@ -1,0 +1,496 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap');
+
+/* Basic Reset */
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  background: #fff;
+  color: #333;
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  height: 60px;
+}
+
+nav a {
+  margin: 0 12px;
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  border-left: 1px solid #ccc;
+  padding-left: 12px;
+}
+
+nav a:first-child {
+  border-left: none;
+}
+
+/* Home Section */
+.home {
+  background-color: #A199EE;
+  color: white;
+  padding: 50px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  min-height: 90vh;
+}
+
+.home-text {
+  max-width: 50%;
+}
+
+.home-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.home-text h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #000;
+}
+
+.home-text p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+.home-img img {
+  max-width: 480px;
+  height: auto;
+}
+
+/* Tourist Section */
+.spots-section {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #ffffff;
+}
+
+.spots-section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: bold;
+  color: #111;
+}
+
+.spots-intro {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.spots-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.spot-card {
+  width: 270px;
+  height: 420px;
+  background: #f9f9f9;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.spot-card:hover {
+  transform: translateY(-5px);
+}
+
+.spot-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+.spot-card h3 {
+  margin: 15px 15px 5px;
+  font-size: 20px;
+  color: #111;
+}
+
+.spot-card p {
+  margin: 0 15px 20px;
+  font-size: 14.5px;
+  color: #333;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.pagination button {
+  background-color: #A199EE;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin: 0 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.pagination button:hover {
+  background-color: #7c6fe0;
+}
+/* === New Feedback Section === */
+/* === Feedback Section === */
+.feedback-section {
+  text-align: center;
+  margin: 80px auto;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.feedback-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.feedback-subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.feedback-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid #9cd36c;
+  border-radius: 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 40px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feedback-content {
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Profile Row */
+.profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+/* Left side: icon + name + city */
+.profile-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-left img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.profile-left .name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.profile-left .location {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Right side: date */
+.date {
+  font-size: 14px;
+  color: #999;
+  flex-shrink: 0;
+}
+
+/* Stars and comment */
+.stars {
+  font-size: 22px;
+  color: #ffcc00;
+  margin: 10px 0;
+}
+
+.comment {
+  font-size: 18px;
+  font-style: italic;
+  color: #444;
+  line-height: 1.6;
+  margin: 0 auto 10px;
+  max-width: 600px;
+}
+
+/* Arrows */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 26px;
+  color: #ff6600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.arrow:hover {
+  color: #e65c00;
+}
+
+.arrow.left { left: 15px; }
+.arrow.right { right: 15px; }
+
+/* Share Button */
+.feedback-btn {
+  margin-top: 30px;
+}
+
+.feedback-btn button {
+  background-color: #ff6600;
+  color: white;
+  padding: 12px 28px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.feedback-btn button:hover {
+  background-color: #e65c00;
+}
+
+/* About section   */
+.footer-horizontal {
+  background-color: #1f1f1f;
+  color: #ccc;
+  padding: 30px 20px 15px;
+  font-size: 15px;
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-brand h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #ff6600;
+  margin-bottom: 4px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer-contact p {
+  margin: 4px 0;
+  color: #ccc;
+}
+
+.footer-contact a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  color: #ff6600;
+}
+
+.footer-social a {
+  color: #ccc;
+  font-size: 20px;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ff6600;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #888;
+  margin-top: 20px;
+}
+
+.footer-horizontal {
+  background-color: #1f1f1f;
+  color: #ccc;
+  padding: 30px 40px 15px; /* reduced side padding */
+  font-size: 15px;
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  max-width: 100%;
+}
+
+/* === Get in Touch Section === */
+.contact-section {
+  padding: 80px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.contact-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: #ff6600;
+  margin-bottom: 20px;
+}
+
+.contact-intro {
+  font-size: 18px;
+  color: #444;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* Contact Info Blocks */
+.contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch; /* ensures equal height */
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.contact-block {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  text-align: center; /* ✅ centers text */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* ✅ centers vertically */
+}
+
+.contact-block h3 {
+  font-size: 20px;
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+.contact-block p,
+.contact-block a {
+  font-size: 15.5px;
+  color: #555;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+
+.contact-block a:hover {
+  color: #d81b60;
+}
+
+/* Contact Form */
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contact-form h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background-color: #ff6600;
+  color: white;
+  padding: 12px 28px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #e65c00;
+}

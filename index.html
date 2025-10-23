@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coimbatore Vandi</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <img src="images/logo.png" alt="Coimbatore Vandi Logo" class="logo" />
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="tourist.html">Tourist Spots</a>
+      <a href="fares.html">Fares</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="about.html">Contact us</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="home-text">
+      <h1>Welcome to <span class="brand">Coimbatore Vandi</span></h1>
+      <h2>Your Ride. Your City. Your Style.</h2>
+      <p>At <strong>Coimbatore Vandi</strong>, we’re not just another taxi service—we’re a <em>movement on wheels</em>, driven by pride in our city and love for the road.</p>
+    </div>
+    <div class="home-img">
+      <img src="images/home3.png" alt="Man with car" />
+    </div>
+  </section>
+
+<!-- Tourist Spots Section -->
+<section id="tourist" class="spots-section">
+  <h2>
+    Explore with <span style="color:#d81b60">Coimbatore Vandi:</span> Local Journeys, Lasting Memories
+  </h2>
+  <p class="spots-intro">
+    Whether you're seeking peace, adventure, or a breath of fresh hill air—our Swift is ready to take you there.
+  </p>
+  <div id="spots-container" class="spots-container">
+    <!-- Cards will be injected here by JS -->
+  </div>
+  <div id="pagination" class="pagination"></div>
+</section>
+
+
+<!-- Feedback Section -->
+<section id="feedback" class="feedback-section">
+  <h2 class="feedback-title">Real Rides. Real Voices.</h2>
+  <p class="feedback-subtitle">Here's what Coimbatore says about us.</p>
+
+  <div class="feedback-card">
+    <button class="arrow left" id="prevBtn">&#60;</button>
+
+    <div class="feedback-content" id="feedbackContent">
+      <!-- Dynamic feedback will be injected here -->
+    </div>
+
+    <button class="arrow right" id="nextBtn">&#62;</button>
+  </div>
+
+  <div class="feedback-btn">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSd08AKRa62fbsqF2yFPmsE3edA6136Z7tgAHt2O1lT2O40A7Q/viewform?usp=dialog  " target="_blank">
+      <button>Share Your Experience</button>
+    </a>
+  </div>
+</section>
+
+<!-- Contact us Section -->
+
+<section id="get-in-touch" class="contact-section">
+  <h2 class="contact-title">Get in Touch</h2>
+  <p class="contact-intro">
+    Have a question, need a ride, or just want to say Vanakkam? We’d love to hear from you. Reach out anytime — we’re just a message away.
+  </p>
+
+  <div class="contact-details">
+    <div class="contact-block">
+      <h3>📍 Our Location</h3>
+      <p>Coimbatore Vandi HQ<br>Gandhipuram, Coimbatore - 641012</p>
+    </div>
+
+    <div class="contact-block">
+      <h3>📞 Call Us</h3>
+      <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+    </div>
+
+    <div class="contact-block">
+      <h3>📧 Email Us</h3>
+      <p><a href="mailto:hello@coimbatorevandi.in">hello@coimbatorevandi.in</a></p>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h3>Send a Message</h3>
+    <form action="https://script.google.com/macros/s/AKfycbxRFI9NeCybnqS2Dus3otNpeVpb9WXGE_CTc1Uz5gYAtJgFIayTy85gUfgsOKWrTTIeMw/exec" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+    
+<footer class="footer-horizontal">
+  <div class="footer-row">
+    <div class="footer-brand">
+      <h3>Coimbatore Vandi</h3>
+      <p>Your trusted ride across Tamil Nadu</p>
+    </div>
+
+    <div class="footer-contact">
+      <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+      <p><strong>Email:</strong> <a href="mailto:hello@coimbatorevandi.in">hello@coimbatorevandi.in</a></p>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://instagram.com/coimbatorevandi" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://twitter.com/coimbatorevandi" target="_blank" aria-label="Twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="mailto:hello@coimbatorevandi.in" aria-label="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Coimbatore Vandi. Made with ❤️ in Tamil Nadu.</p>
+  </div>
+</footer>
+
+
+<!-- Link Tourist JS -->
+<script src="script/tourist.js"></script>
+<script src="feedback.js"></script>
+</body>
+</html>
+
+</body>
+</html>
+
